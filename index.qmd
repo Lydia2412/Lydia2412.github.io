@@ -3,7 +3,9 @@ title: "Welcome"
 ---
 
 ::: {.hero}
-## I am Lydia Woldemichael
+## My name is Lydia Woldemichael
+
+I am a recent Biochemistry undergraduate from the University of Washington with interests in protein synthesis, genoics, and overall computational biology research. Here you will find the projects I have worked on during my time at the UNiversity of Washington.
 
 Write a short introduction that tells visitors who you are, what this site is about, or what they can find here.
 
@@ -13,7 +15,7 @@ Write a short introduction that tells visitors who you are, what this site is ab
 
 ## What I do
 
-Replace this section with two or three sentences about your work, interests, research, community, or project.
+I have been a part of two research groups; the Musculoskeletal Systems Biology Lab at the University of washington and the Biostatistics Department at Fred Hutch. My projects focused on data analysis of quantatative Replace this section with two or three sentences about your work, interests, research, community, or project.
 
 ## Featured work
 
