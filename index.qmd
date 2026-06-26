@@ -3,7 +3,7 @@ title: "Welcome"
 ---
 
 ::: {.hero}
-## Your Name or Project
+## I am Lydia Woldemichael
 
 Write a short introduction that tells visitors who you are, what this site is about, or what they can find here.
 
